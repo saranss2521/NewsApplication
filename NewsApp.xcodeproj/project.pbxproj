@@ -1,0 +1,693 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		611BEEC3305D30B2008A89EB /* DeviceLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 611BEEC2305D30AE008A89EB /* DeviceLayout.swift */; };
+		61B0FAF7305D26E100B3DFFE /* CustomTopCornersShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61B0FAF6305D26D900B3DFFE /* CustomTopCornersShape.swift */; };
+		A10000012B00000100000001 /* NewsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000022B00000100000001 /* NewsApp.swift */; };
+		A10000032B00000100000001 /* Article.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000042B00000100000001 /* Article.swift */; };
+		A10000052B00000100000001 /* APIResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000062B00000100000001 /* APIResponse.swift */; };
+		A10000072B00000100000001 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000082B00000100000001 /* Category.swift */; };
+		A10000092B00000100000001 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000A2B00000100000001 /* NetworkService.swift */; };
+		A100000B2B00000100000001 /* APIEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000C2B00000100000001 /* APIEndpoint.swift */; };
+		A100000D2B00000100000001 /* ImageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000E2B00000100000001 /* ImageCache.swift */; };
+		A100000F2B00000100000001 /* BookmarkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000102B00000100000001 /* BookmarkManager.swift */; };
+		A10000112B00000100000001 /* NewsFeedViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000122B00000100000001 /* NewsFeedViewModel.swift */; };
+		A10000132B00000100000001 /* ArticleDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000142B00000100000001 /* ArticleDetailViewModel.swift */; };
+		A10000152B00000100000001 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000162B00000100000001 /* Date+Extensions.swift */; };
+		A10000172B00000100000001 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000182B00000100000001 /* Theme.swift */; };
+		A10000192B00000100000001 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001A2B00000100000001 /* View+Extensions.swift */; };
+		A100001B2B00000100000001 /* ShimmerModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001C2B00000100000001 /* ShimmerModifier.swift */; };
+		A100001D2B00000100000001 /* CachedAsyncImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001E2B00000100000001 /* CachedAsyncImageView.swift */; };
+		A100001F2B00000100000001 /* NewsSiteBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000202B00000100000001 /* NewsSiteBadgeView.swift */; };
+		A10000212B00000100000001 /* SearchHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000222B00000100000001 /* SearchHeaderView.swift */; };
+		A10000232B00000100000001 /* CategoryPillsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000242B00000100000001 /* CategoryPillsView.swift */; };
+		A10000252B00000100000001 /* ArticleRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000262B00000100000001 /* ArticleRowView.swift */; };
+		A10000272B00000100000001 /* FeedLoadingSkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000282B00000100000001 /* FeedLoadingSkeletonView.swift */; };
+		A10000292B00000100000001 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002A2B00000100000001 /* EmptyStateView.swift */; };
+		A100002B2B00000100000001 /* ErrorStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002C2B00000100000001 /* ErrorStateView.swift */; };
+		A100002D2B00000100000001 /* DiscoverFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002E2B00000100000001 /* DiscoverFeedView.swift */; };
+		A100002F2B00000100000001 /* ArticleDetailContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000302B00000100000001 /* ArticleDetailContentView.swift */; };
+		A10000312B00000100000001 /* ArticleDetailPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000322B00000100000001 /* ArticleDetailPagerView.swift */; };
+		A10000332B00000100000001 /* SafariWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000342B00000100000001 /* SafariWebView.swift */; };
+		A10000352B00000100000001 /* AdaptiveMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000362B00000100000001 /* AdaptiveMainView.swift */; };
+		A10000372B00000100000001 /* BookmarksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000382B00000100000001 /* BookmarksView.swift */; };
+		A10000392B00000100000001 /* PreviewData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100003A2B00000100000001 /* PreviewData.swift */; };
+		A100003B2B00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A100003C2B00000100000001 /* Assets.xcassets */; };
+		B10000012B00000100000001 /* MockNetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000022B00000100000001 /* MockNetworkService.swift */; };
+		B10000032B00000100000001 /* ArticleDecodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000042B00000100000001 /* ArticleDecodingTests.swift */; };
+		B10000052B00000100000001 /* NewsFeedViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000062B00000100000001 /* NewsFeedViewModelTests.swift */; };
+		B10000072B00000100000001 /* DateFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000082B00000100000001 /* DateFormatterTests.swift */; };
+		B10000092B00000100000001 /* BookmarkManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000A2B00000100000001 /* BookmarkManagerTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C10000012B00000100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000012B00000100000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E10000012B00000100000001;
+			remoteInfo = NewsApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		611BEEC2305D30AE008A89EB /* DeviceLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceLayout.swift; sourceTree = "<group>"; };
+		61B0FAF6305D26D900B3DFFE /* CustomTopCornersShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTopCornersShape.swift; sourceTree = "<group>"; };
+		A10000022B00000100000001 /* NewsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsApp.swift; sourceTree = "<group>"; };
+		A10000042B00000100000001 /* Article.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Article.swift; sourceTree = "<group>"; };
+		A10000062B00000100000001 /* APIResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIResponse.swift; sourceTree = "<group>"; };
+		A10000082B00000100000001 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		A100000A2B00000100000001 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		A100000C2B00000100000001 /* APIEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIEndpoint.swift; sourceTree = "<group>"; };
+		A100000E2B00000100000001 /* ImageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCache.swift; sourceTree = "<group>"; };
+		A10000102B00000100000001 /* BookmarkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkManager.swift; sourceTree = "<group>"; };
+		A10000122B00000100000001 /* NewsFeedViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedViewModel.swift; sourceTree = "<group>"; };
+		A10000142B00000100000001 /* ArticleDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailViewModel.swift; sourceTree = "<group>"; };
+		A10000162B00000100000001 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		A10000182B00000100000001 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A100001A2B00000100000001 /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+		A100001C2B00000100000001 /* ShimmerModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShimmerModifier.swift; sourceTree = "<group>"; };
+		A100001E2B00000100000001 /* CachedAsyncImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachedAsyncImageView.swift; sourceTree = "<group>"; };
+		A10000202B00000100000001 /* NewsSiteBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsSiteBadgeView.swift; sourceTree = "<group>"; };
+		A10000222B00000100000001 /* SearchHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchHeaderView.swift; sourceTree = "<group>"; };
+		A10000242B00000100000001 /* CategoryPillsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryPillsView.swift; sourceTree = "<group>"; };
+		A10000262B00000100000001 /* ArticleRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleRowView.swift; sourceTree = "<group>"; };
+		A10000282B00000100000001 /* FeedLoadingSkeletonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedLoadingSkeletonView.swift; sourceTree = "<group>"; };
+		A100002A2B00000100000001 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		A100002C2B00000100000001 /* ErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorStateView.swift; sourceTree = "<group>"; };
+		A100002E2B00000100000001 /* DiscoverFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverFeedView.swift; sourceTree = "<group>"; };
+		A10000302B00000100000001 /* ArticleDetailContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailContentView.swift; sourceTree = "<group>"; };
+		A10000322B00000100000001 /* ArticleDetailPagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailPagerView.swift; sourceTree = "<group>"; };
+		A10000342B00000100000001 /* SafariWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebView.swift; sourceTree = "<group>"; };
+		A10000362B00000100000001 /* AdaptiveMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveMainView.swift; sourceTree = "<group>"; };
+		A10000382B00000100000001 /* BookmarksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarksView.swift; sourceTree = "<group>"; };
+		A100003A2B00000100000001 /* PreviewData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewData.swift; sourceTree = "<group>"; };
+		A100003C2B00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A100003E2B00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000002B00000100000001 /* NewsAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewsAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000022B00000100000001 /* MockNetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNetworkService.swift; sourceTree = "<group>"; };
+		B10000042B00000100000001 /* ArticleDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDecodingTests.swift; sourceTree = "<group>"; };
+		B10000062B00000100000001 /* NewsFeedViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedViewModelTests.swift; sourceTree = "<group>"; };
+		B10000082B00000100000001 /* DateFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatterTests.swift; sourceTree = "<group>"; };
+		B100000A2B00000100000001 /* BookmarkManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkManagerTests.swift; sourceTree = "<group>"; };
+		E10000022B00000100000001 /* NewsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NewsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000012B00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000022B00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000012B00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000022B00000100000001 /* NewsApp */,
+				G10000102B00000100000001 /* NewsAppTests */,
+				G10000122B00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000022B00000100000001 /* NewsApp */ = {
+			isa = PBXGroup;
+			children = (
+				611BEEC2305D30AE008A89EB /* DeviceLayout.swift */,
+				61B0FAF6305D26D900B3DFFE /* CustomTopCornersShape.swift */,
+				G10000032B00000100000001 /* App */,
+				G10000042B00000100000001 /* Models */,
+				G10000052B00000100000001 /* Services */,
+				G10000062B00000100000001 /* ViewModels */,
+				G10000072B00000100000001 /* Views */,
+				G10000082B00000100000001 /* Utilities */,
+				G10000092B00000100000001 /* Resources */,
+				G100000A2B00000100000001 /* Preview Content */,
+			);
+			path = NewsApp;
+			sourceTree = "<group>";
+		};
+		G10000032B00000100000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A10000022B00000100000001 /* NewsApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10000042B00000100000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000042B00000100000001 /* Article.swift */,
+				A10000062B00000100000001 /* APIResponse.swift */,
+				A10000082B00000100000001 /* Category.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10000052B00000100000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A100000A2B00000100000001 /* NetworkService.swift */,
+				A100000C2B00000100000001 /* APIEndpoint.swift */,
+				A100000E2B00000100000001 /* ImageCache.swift */,
+				A10000102B00000100000001 /* BookmarkManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G10000062B00000100000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A10000122B00000100000001 /* NewsFeedViewModel.swift */,
+				A10000142B00000100000001 /* ArticleDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		G10000072B00000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				G100000B2B00000100000001 /* Components */,
+				G100000C2B00000100000001 /* Feed */,
+				G100000D2B00000100000001 /* Detail */,
+				G100000E2B00000100000001 /* Bookmarks */,
+				G100000F2B00000100000001 /* iPad */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G10000082B00000100000001 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A10000162B00000100000001 /* Date+Extensions.swift */,
+				A10000182B00000100000001 /* Theme.swift */,
+				A100001A2B00000100000001 /* View+Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		G10000092B00000100000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A100003C2B00000100000001 /* Assets.xcassets */,
+				A100003E2B00000100000001 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G100000A2B00000100000001 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A100003A2B00000100000001 /* PreviewData.swift */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		G100000B2B00000100000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A100001C2B00000100000001 /* ShimmerModifier.swift */,
+				A100001E2B00000100000001 /* CachedAsyncImageView.swift */,
+				A10000202B00000100000001 /* NewsSiteBadgeView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G100000C2B00000100000001 /* Feed */ = {
+			isa = PBXGroup;
+			children = (
+				A10000222B00000100000001 /* SearchHeaderView.swift */,
+				A10000242B00000100000001 /* CategoryPillsView.swift */,
+				A10000262B00000100000001 /* ArticleRowView.swift */,
+				A10000282B00000100000001 /* FeedLoadingSkeletonView.swift */,
+				A100002A2B00000100000001 /* EmptyStateView.swift */,
+				A100002C2B00000100000001 /* ErrorStateView.swift */,
+				A100002E2B00000100000001 /* DiscoverFeedView.swift */,
+			);
+			path = Feed;
+			sourceTree = "<group>";
+		};
+		G100000D2B00000100000001 /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				A10000302B00000100000001 /* ArticleDetailContentView.swift */,
+				A10000322B00000100000001 /* ArticleDetailPagerView.swift */,
+				A10000342B00000100000001 /* SafariWebView.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		G100000E2B00000100000001 /* Bookmarks */ = {
+			isa = PBXGroup;
+			children = (
+				A10000382B00000100000001 /* BookmarksView.swift */,
+			);
+			path = Bookmarks;
+			sourceTree = "<group>";
+		};
+		G100000F2B00000100000001 /* iPad */ = {
+			isa = PBXGroup;
+			children = (
+				A10000362B00000100000001 /* AdaptiveMainView.swift */,
+			);
+			path = iPad;
+			sourceTree = "<group>";
+		};
+		G10000102B00000100000001 /* NewsAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				G10000112B00000100000001 /* Mocks */,
+				B10000042B00000100000001 /* ArticleDecodingTests.swift */,
+				B10000062B00000100000001 /* NewsFeedViewModelTests.swift */,
+				B10000082B00000100000001 /* DateFormatterTests.swift */,
+				B100000A2B00000100000001 /* BookmarkManagerTests.swift */,
+			);
+			path = NewsAppTests;
+			sourceTree = "<group>";
+		};
+		G10000112B00000100000001 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				B10000022B00000100000001 /* MockNetworkService.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		G10000122B00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E10000022B00000100000001 /* NewsApp.app */,
+				B10000002B00000100000001 /* NewsAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B10000102B00000100000001 /* NewsAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = H10000022B00000100000001 /* Build configuration list for PBXNativeTarget "NewsAppTests" */;
+			buildPhases = (
+				S10000022B00000100000001 /* Sources */,
+				F10000022B00000100000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D10000022B00000100000001 /* PBXTargetDependency */,
+			);
+			name = NewsAppTests;
+			productName = NewsAppTests;
+			productReference = B10000002B00000100000001 /* NewsAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E10000012B00000100000001 /* NewsApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = H10000012B00000100000001 /* Build configuration list for PBXNativeTarget "NewsApp" */;
+			buildPhases = (
+				S10000012B00000100000001 /* Sources */,
+				F10000012B00000100000001 /* Frameworks */,
+				R10000012B00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NewsApp;
+			productName = NewsApp;
+			productReference = E10000022B00000100000001 /* NewsApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000012B00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B10000102B00000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = E10000012B00000100000001;
+					};
+					E10000012B00000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = H10000002B00000100000001 /* Build configuration list for PBXProject "NewsApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10000012B00000100000001;
+			productRefGroup = G10000122B00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000012B00000100000001 /* NewsApp */,
+				B10000102B00000100000001 /* NewsAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000012B00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100003B2B00000100000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000012B00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000012B00000100000001 /* NewsApp.swift in Sources */,
+				A10000032B00000100000001 /* Article.swift in Sources */,
+				A10000052B00000100000001 /* APIResponse.swift in Sources */,
+				611BEEC3305D30B2008A89EB /* DeviceLayout.swift in Sources */,
+				A10000072B00000100000001 /* Category.swift in Sources */,
+				A10000092B00000100000001 /* NetworkService.swift in Sources */,
+				A100000B2B00000100000001 /* APIEndpoint.swift in Sources */,
+				A100000D2B00000100000001 /* ImageCache.swift in Sources */,
+				A100000F2B00000100000001 /* BookmarkManager.swift in Sources */,
+				A10000112B00000100000001 /* NewsFeedViewModel.swift in Sources */,
+				61B0FAF7305D26E100B3DFFE /* CustomTopCornersShape.swift in Sources */,
+				A10000132B00000100000001 /* ArticleDetailViewModel.swift in Sources */,
+				A10000152B00000100000001 /* Date+Extensions.swift in Sources */,
+				A10000172B00000100000001 /* Theme.swift in Sources */,
+				A10000192B00000100000001 /* View+Extensions.swift in Sources */,
+				A100001B2B00000100000001 /* ShimmerModifier.swift in Sources */,
+				A100001D2B00000100000001 /* CachedAsyncImageView.swift in Sources */,
+				A100001F2B00000100000001 /* NewsSiteBadgeView.swift in Sources */,
+				A10000212B00000100000001 /* SearchHeaderView.swift in Sources */,
+				A10000232B00000100000001 /* CategoryPillsView.swift in Sources */,
+				A10000252B00000100000001 /* ArticleRowView.swift in Sources */,
+				A10000272B00000100000001 /* FeedLoadingSkeletonView.swift in Sources */,
+				A10000292B00000100000001 /* EmptyStateView.swift in Sources */,
+				A100002B2B00000100000001 /* ErrorStateView.swift in Sources */,
+				A100002D2B00000100000001 /* DiscoverFeedView.swift in Sources */,
+				A100002F2B00000100000001 /* ArticleDetailContentView.swift in Sources */,
+				A10000312B00000100000001 /* ArticleDetailPagerView.swift in Sources */,
+				A10000332B00000100000001 /* SafariWebView.swift in Sources */,
+				A10000352B00000100000001 /* AdaptiveMainView.swift in Sources */,
+				A10000372B00000100000001 /* BookmarksView.swift in Sources */,
+				A10000392B00000100000001 /* PreviewData.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000022B00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000012B00000100000001 /* MockNetworkService.swift in Sources */,
+				B10000032B00000100000001 /* ArticleDecodingTests.swift in Sources */,
+				B10000052B00000100000001 /* NewsFeedViewModelTests.swift in Sources */,
+				B10000072B00000100000001 /* DateFormatterTests.swift in Sources */,
+				B10000092B00000100000001 /* BookmarkManagerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D10000022B00000100000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E10000012B00000100000001 /* NewsApp */;
+			targetProxy = C10000012B00000100000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		J10000012B00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDEFINED_VARIABLES = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		J10000022B00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDEFINED_VARIABLES = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		J10000032B00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NewsApp/Preview Content\"";
+				DEVELOPMENT_TEAM = 9G2UK39YSW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NewsApp/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = News;
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saran.News;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		J10000042B00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NewsApp/Preview Content\"";
+				DEVELOPMENT_TEAM = 9G2UK39YSW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NewsApp/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = News;
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saran.News;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		J10000052B00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NewsAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NewsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NewsApp";
+			};
+			name = Debug;
+		};
+		J10000062B00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NewsAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NewsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NewsApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		H10000002B00000100000001 /* Build configuration list for PBXProject "NewsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				J10000012B00000100000001 /* Debug */,
+				J10000022B00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		H10000012B00000100000001 /* Build configuration list for PBXNativeTarget "NewsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				J10000032B00000100000001 /* Debug */,
+				J10000042B00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		H10000022B00000100000001 /* Build configuration list for PBXNativeTarget "NewsAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				J10000052B00000100000001 /* Debug */,
+				J10000062B00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000012B00000100000001 /* Project object */;
+}
